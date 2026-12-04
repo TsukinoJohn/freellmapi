@@ -51,6 +51,8 @@ def process(video, cfg, templates):
 def main():
     require_ffmpeg()
     cfg = load_config()
+    for name in ("input", "output", "templates", "music"):
+        (ROOT / name).mkdir(exist_ok=True)
     if len(sys.argv) > 1:
         videos = [Path(a) for a in sys.argv[1:]]
     else:
