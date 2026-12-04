@@ -1,0 +1,16 @@
+{
+  "analysis_height": 720,
+  "roi": {"x": 0.20, "y": 0.08, "w": 0.60, "h": 0.30},
+  "scan_fps": 3,
+  "match_threshold": 0.78,
+  "priority": {"savage": 100, "maniac": 80, "triple": 60, "double": 40, "kill": 20, "audio": 10},
+  "seconds_before": 10,
+  "seconds_after": 4,
+  "merge_gap": 12,
+  "max_clip_seconds": 30,
+  "max_clips": 6,
+  "crop_aspect": 1.3333,
+  "music_volume": 0.20,
+  "sfx_volume": 0.70,
+  "punch_zoom": 1.15
+}

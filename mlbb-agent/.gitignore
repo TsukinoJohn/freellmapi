@@ -1,0 +1,7 @@
+.venv/
+input/
+output/
+.env
+__pycache__/
+sfx/
+sounds_log.csv
